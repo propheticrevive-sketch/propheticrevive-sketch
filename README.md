@@ -1,16 +1,16 @@
-## Hi there 👋
+# Prophetic Revive
 
-<!--
-**propheticrevive-sketch/propheticrevive-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Prophetic Revive is based in Dinajpur and provides Qur'an- and Sunnah-based Shariah Ruqyah, Hijama, and counseling.
 
-Here are some ideas to get you started:
+## Our Services
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+1. Ruqyah Service — রুকইয়াহ সেবা
+2. Hijama (Cupping) Therapy — হিজামা (কাপিং) থেরাপি
+3. Mental Health and Family Counseling — মানসিক স্বাস্থ্য ও পারিবারিক কাউন্সেলিং
+4. Sunnah Lifestyle Guidance — সুন্নাহ লাইফস্টাইল গাইডেন্স
+
+## Contact
+
+- **Address:** Kalitala, behind Nabil Counter, Sadar, Dinajpur (কালীতলা, নাবিল কাউন্টারের পেছনে, সদর, দিনাজপুর)
+- **Phone:** 01601-622443
+- **Website:** [https://propheticrevive.com](https://propheticrevive.com)
